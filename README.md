@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello world, I'm LynxMartin
 
-<!--
-**LynxMartin/LynxMartin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is always a bug. Indie hacker.
 
-Here are some ideas to get you started:
+**Who am I:** Indie hacker · Go & PostgreSQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm up to:** Exploring APIs; Building a data pipeline; Learning Lua and Scala.
+
+**Things I build with:** TypeScript, TypeScript, React & Node.js, Rust & WebAssembly, Java, Haskell
+
+**Away from the keyboard:** Enjoys piano. Usually outside when the weather cooperates.
+
+Feel free to reach out if something here resonates.
